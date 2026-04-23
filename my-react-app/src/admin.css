@@ -1,0 +1,421 @@
+
+.admin-menubar{
+    position: absolute;
+    width: 4rem;
+    height: 100vh;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    top: 0px;
+    transition: 0.5s ease-in-out;
+    z-index: 1;
+    box-shadow: 0px 0px 10px 0px #61dafb;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-image: linear-gradient(to right, #61dafb00, #21a1f171);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+.admin-menubar ul{
+    position: relative;
+    top: 1rem;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+.admin-menubar ul li button{
+    position: relative;
+    width: 100%;
+    height: 3rem;
+    background-color: transparent;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+    color: black;
+    cursor: pointer;
+    border-bottom: 1px solid black;
+    margin-bottom: 1.5rem;
+}
+.admin-menubar ul li button img{
+    width: 30px;
+}
+.admin-menubar ul li .Logout-btn{
+    position: absolute;
+    bottom: 20px;
+}
+
+/* Base styles for the glass panels */
+.admin-content {
+    position: relative;
+    left: 10px;
+    padding: 2rem;
+    transition: opacity 0.3s ease;
+}
+
+.summary-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* Apply this class to your summary div containers (present, absent, late) */
+.present-summary, .absent-summary, .late-summary {
+    position: relative;
+    width: 20%;
+    background-image: linear-gradient(to right, #61dafb00, #21a1f171);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+.present-summary::before{
+    content: "Present Summary";
+}
+.absent-summary::before{
+    content: "Absent Summary";
+}
+.late-summary::before{
+    content: "Late-In Summary";
+}
+ul li{
+    list-style: none;
+}
+.present-summary ul li img, .absent-summary ul li img, .late-summary ul li img{
+    width: 3rem;
+    margin: 10px;
+}
+
+
+/* Table container as a glass panel */
+.student-list {
+    position: relative;
+    width: 70%;
+    left: 16rem;
+    background-image: linear-gradient(to right, #61dafb00, #21a1f171);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+/* Table specific styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    
+}
+
+th {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Row hover effect */
+tr:hover {
+  background: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+}
+
+.id{
+    position: relative;
+    left: 0px;
+    
+}
+.name{
+    position: absolute;
+    left: 7.6rem;
+    transform: translateX(6%);
+}
+.presents{
+    position: absolute;
+    left: 24rem;
+    transform: translateX(45%); 
+}
+.lates{
+    position: absolute;
+    left: 41rem;
+    transform: translateX(55%);
+}
+.absents{
+    position: absolute;
+    right: 27.5rem;
+    transform: translateX(65%);
+}
+.times{
+    position: absolute;
+    right: 10.8rem;
+    transform: translateX(32%);
+}
+
+/*Create Account Style*/
+.register-bg{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+.register-container{
+    position: relative;
+    width: 75%;
+    height: 70%;
+    background-image: linear-gradient(to right, #61dafb00, #21a1f171);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 10px 10px 30px 0.1px #61dafb65;
+    border-radius: 10px;
+}
+.register-container form{
+    position: relative;
+    top: 7rem;
+}
+.register-container p{
+    position: relative;
+    width: 40px;
+    left: 8.5rem;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.534);
+    z-index: 1;
+    background-color: transparent;
+    pointer-events: none;
+}
+#fn{
+    position: absolute;
+    top: 0.5rem;
+    width: 63px;
+    left: 3rem;
+    font-size: 20px;
+    
+}
+#mn{
+    position: absolute;
+    width: 77px;
+    font-size: 20px;
+    top: 5rem;
+    left: 3rem;
+}
+#ln{
+    position: absolute;
+    width: 60px;
+    font-size: 20px;
+    top: 9.5rem;
+    left: 3rem;
+}
+#age{
+    position: absolute;
+    width: 25px;
+    font-size: 20px;
+    top: 14rem;
+    left: 3rem;  
+}
+#address{
+    position: absolute;
+    width: 50px;
+    font-size: 20px;
+    top: 18.5rem;
+    left: 3rem;
+}
+#contact{
+    position: absolute;
+    width: 48px;
+    font-size: 20px;
+    top: 23rem;
+    left: 3rem;
+}
+.register-container input{
+    position: relative;
+    display: flex;
+    width: 30%;
+    height: 40px;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.534);
+    border-radius: 10px;
+    outline: none;
+    background-image: linear-gradient(to right, #61dafb00, #21a1f171);
+    font-size: 20px;
+    left: 1rem;
+}
+
+.register-container input:nth-child(2):focus{
+    box-shadow: 0px 0px 20px 0px #61dafb;
+    border: 2px solid #61dafb;
+    transform: translate(-1, -1);
+}
+
+.register-container input:nth-child(4):focus{
+    box-shadow: 0px 0px 20px 0px #61dafb;
+    border: 2px solid #61dafb;
+    transform: translate(-1, -1);
+}
+
+.register-container input:nth-child(6):focus{
+    box-shadow: 0px 0px 20px 0px #61dafb;
+    border: 2px solid #61dafb;
+    transform: translate(-1, -1);
+}
+
+.register-container input:nth-child(8):focus{
+    box-shadow: 0px 0px 20px 0px #61dafb;
+    border: 2px solid #61dafb;
+    transform: translate(-1, -1);
+}
+
+.register-container input:nth-child(10):focus{
+    box-shadow: 0px 0px 20px 0px #61dafb;
+    border: 2px solid #61dafb;
+    transform: translate(-1, -1);
+}
+
+.register-container input:nth-child(12):focus{
+    box-shadow: 0px 0px 20px 0px #61dafb;
+    border: 2px solid #61dafb;
+    transform: translate(-1, -1);
+}
+
+.register-container form .upload-btn{
+    position: absolute;
+    width: 20rem;
+    height: 20rem;
+    left: 30rem;
+    top: 0rem;
+    
+}
+
+.register-container form .reg-btn{
+    position: absolute;
+    width: 22.3%;
+    height: 10%;
+    bottom: 1rem;
+    left: 30rem;
+    border: 1px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    background-image: linear-gradient(to right, #09507c, #00c8ff);
+    color: black;
+}
+
+.register-container form .reg-btn:hover{
+    color: white;
+    background-image: linear-gradient(to right, #00c8ff, #09507c);
+    border: 1px solid #82dff8;
+}
+
+/* ACTION CSS */
+
+.firstname.fs-moved{
+    transform: translate(-15px, -35px);
+    color: #61dafb;
+    
+}
+.firstname{
+    transition: 0.5s ease;
+    transform: translateY(0px);
+    color: rgba(0, 0, 0, 0.534);
+}
+.middlename.mn-moved{
+    transform: translate(-15px, -35px);
+    color: #61dafb;
+}
+.middlename{
+    transition: 0.5s ease;
+    transform: translateY(0px);
+    color: rgba(0, 0, 0, 0.534);
+}
+.lastname.ls-moved{
+    transform: translate(-15px, -35px);
+    color: #61dafb;
+}
+.lastname{
+    transition: 0.5s ease;
+    transform: translateY(0px);
+    color: rgba(0, 0, 0, 0.534);
+}
+.age.age-moved{
+    top: 10rem;
+    transform: translate(-15px, -35px);
+    color: #61dafb;
+}
+.age{
+    transition: 0.5s ease;
+    transform: translateY(0px);
+    color: rgba(0, 0, 0, 0.534);
+}
+.address.moved{
+    transform: translate(-15px, -35px);
+    color: #61dafb;
+}
+.address{
+    transition: 0.5s ease;
+    transform: translateY(0px);
+    color: rgba(0, 0, 0, 0.534);
+}
+.contact.moved{
+    transform: translate(-15px, -35px);
+    color: #61dafb;
+}
+.contact{
+    transition: 0.5s ease;
+    transform: translateY(0px);
+    color: rgba(0, 0, 0, 0.534);
+}
+
+/*Dates of Days*/
+.dates-container{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+   
+}
+.dates-content{
+    position: absolute;
+    background-image: linear-gradient(to right, #61dafb00, #21a1f171);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    z-index: 1;
+    right: -15rem;
+    top: 7rem;
+    transition: 0.5s ease;
+}
+.dates-content h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.dates-content ul{
+    display:table-row;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.dates-content ul li{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 10px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    margin: 10px;
+}

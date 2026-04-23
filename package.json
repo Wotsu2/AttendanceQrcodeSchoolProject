@@ -1,0 +1,21 @@
+{
+  "name": "attendance-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "qr-scanner": "^1.4.2",
+    "qrcode.react": "^4.2.0",
+    "qrcodejs": "^1.0.0",
+    "react-icons": "^5.6.0",
+    "react-router-dom": "^7.14.0",
+    "react-to-print": "^3.3.0"
+  }
+}
